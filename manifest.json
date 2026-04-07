@@ -2,9 +2,7 @@
   "name": "plugin-template",
   "short_name": "ubiquity-os/plugin-template@issue-17-deno-deploy-workflow",
   "description": "UbiquityOS plugin template repository with TypeScript support.",
-  "ubiquity:listeners": [
-    "pull_request_review_comment.created"
-  ],
+  "ubiquity:listeners": [],
   "skipBotEvents": true,
   "configuration": {
     "default": {},
